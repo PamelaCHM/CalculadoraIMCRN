@@ -1,4 +1,3 @@
-// components/ThemeText.tsx
 import { Colors } from '@/constants/colors';
 import { estilosGloables } from '@/styles/estilosGlobales';
 import { Text } from 'react-native';
